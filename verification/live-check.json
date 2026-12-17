@@ -1,0 +1,41 @@
+{
+  "passed": 23,
+  "failed": 0,
+  "checks": [
+    "Daniil original workflow and local notification contract tests",
+    "Core original workflow and regression tests on PostgreSQL",
+    "Anonymous integration access rejected",
+    "Single login reaches both backend identities",
+    "Direct backend access and forged assertion rejected",
+    "Second writable proposal source disabled",
+    "Common profile course, skills and availability reach team search",
+    "Notification email comes from the signed account profile",
+    "Embedded profile saves back to common account",
+    "Profile remains consistent on following module request",
+    "Admin profile request cannot overwrite a student with the same numeric id",
+    "Internal idea binding endpoint cannot be called by browser",
+    "Idea conversion creates one team and one technical task",
+    "Converted draft visible in unified task list",
+    "Assigned teacher review, revision and complete version history",
+    "Multipart attachment upload and authorized download",
+    "Accepted task publishes one project workspace",
+    "Recommendations use synchronized candidate skills and hours",
+    "Accepted team membership grants project board access",
+    "Team member can read agreed task snapshot from project board",
+    "Team member can collaborate on stages; outsider cannot",
+    "Original ideas interface served behind common login",
+    "Ideas UI uses authenticated same-origin gateway"
+  ],
+  "environment": "Windows, Node 24, PostgreSQL; isolated synthetic fixtures",
+  "checked_at": "2026-12-17T18:10:22Z",
+  "upstreams": {
+    "egor": {
+      "url": "https://github.com/Egorvan606-senior/spbieiu-tech",
+      "commit": "b52b1ab5326ba382d7549bdadd4e646be74aa9a5"
+    },
+    "daniil": {
+      "url": "https://github.com/daniil179/spbieiu-tech-ideas-teams",
+      "commit": "61ee2e3bc1323126bdc5ed704fba5f2acea4634f"
+    }
+  }
+}

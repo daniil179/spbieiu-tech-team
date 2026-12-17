@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-16T15:14:00.966781+00:00",
+  "actor": "anna",
+  "recipient": "daniil",
+  "idea_id": 1,
+  "idea_title": "Навигатор студенческих проектов",
+  "test_marker": "620322cd",
+  "method": "comment HTTP API -> notification queue -> running worker -> Telegram API",
+  "status": "sent",
+  "comment_id": 14,
+  "delivery": {
+    "notification_id": 36,
+    "text": "Новый комментарий от Анна к идее «Навигатор студенческих проектов».",
+    "state": "sent",
+    "attempts": 1,
+    "sent_at": "2026-12-16T18:14:01.168801+03:00",
+    "error": ""
+  }
+}

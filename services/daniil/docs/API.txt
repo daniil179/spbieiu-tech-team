@@ -1,0 +1,57 @@
+API «СПбИЭиУ Tech», версия 1.0
+Базовый адрес локального стенда: http://127.0.0.1:8093
+Формат тела: application/json. Идентификаторы — целые числа, время — UTC в ответе HTTP.
+POST/PATCH: cookie сессии и заголовок X-CSRF-Token. До входа получить GET /api/session.
+После входа/регистрации использовать НОВЫЙ csrf из ответа. Пароли в API не возвращаются.
+
+Публичные методы:
+GET /health — состояние БД и web-компонента.
+GET /api/session — {user: null|{id,username,display_name,role}, csrf: "..."}.
+GET /api/ideas?limit=20&offset=0&tag=python&q=каталог — лента; limit 1–50, offset 0–1000000.
+GET /api/ideas/{id} — идея, комментарии, связанный проект; скрытое доступно только модератору.
+POST /api/login — {username,password}; ответ {user,csrf}.
+POST /api/register — {username,display_name,email,password,course,free_hours,skills:[],consent:true}.
+  Курс 1–6, часы 0–40, пароль 10–128, логин [a-z0-9_] длиной 3–40.
+POST /api/logout — {}. Удаляет локальную сессию.
+
+Методы авторизованного студента:
+POST /api/ideas — {title,body,tags:[]}; 201 и созданная идея.
+POST /api/ideas/{id}/vote — {value:1} или {value:-1}; повторный голос обновляет значение; ответ {score}.
+POST /api/ideas/{id}/subscribe — {enabled:true|false}.
+POST /api/ideas/{id}/comments — {body,parent_id:null|id}; 201; @username создаёт уведомление.
+  parent_id должен относиться к той же идее и не быть скрытым.
+POST /api/ideas/{id}/convert — {}. Только автор; первая операция 201, повторная 200 с тем же проектом.
+GET /api/students?skill=git&course=3&hours=4 — до 100 профилей без e-mail и telegram_chat_id.
+GET /api/openings — открытые роли (до 100).
+POST /api/openings — {team_id,title,skills:[],course:null|1..6,min_hours:0..40}. Только владелец команды.
+GET /api/openings/{id}/recommendations — только владелец; до 20 студентов по убыванию score;
+  включает matched_skills, reason и действующие rules. Кеш до 5 секунд.
+POST /api/openings/{id}/applications — {kind:"application",message:"..."}; от текущего пользователя.
+  Приглашение: {kind:"invitation",student_id:4,message:"..."}; отправляет только владелец команды.
+GET /api/applications — свои заявки/приглашения и обращения в собственные команды (до 100).
+POST /api/applications/{id}/decision — {status:"accepted"|"declined"}.
+  Заявка: решение владельца; приглашение: решение получателя. Повторное решение — 409.
+  Принятие и добавление участника выполняются в одной транзакции.
+GET /api/teams — команды, в которых текущий пользователь состоит, с участниками и ролями.
+PATCH /api/teams/{id} — {chat_url:"https://t.me/..."}; только владелец; другой протокол запрещён.
+GET /api/notifications — только свои события, read_at и состояния каналов, до 100 записей.
+POST /api/notifications/{id}/read — {}; чужое событие — 404.
+GET /api/profile — skills,free_hours,email_enabled,telegram_linked текущего пользователя.
+PATCH /api/profile — {skills:[],free_hours:8,email_enabled:true}.
+POST /api/bot/link — {}; одноразовый code на 10 минут; url, если задан BOT_USERNAME.
+POST /api/reports — {idea_id:2,reason:"..."} ИЛИ {comment_id:9,reason:"..."}; 201.
+
+Модератор:
+GET /api/moderation — жалобы с содержимым и статусом, до 100.
+POST /api/moderation/{report_id} — {hide:true|false}; скрывает/восстанавливает контент,
+  закрывает жалобу и сохраняет audit_log. Студенту — 403.
+
+Коды: 200 успех; 201 создание; 400 неверные поля/связи; 401 вход; 403 права/CSRF;
+404 отсутствует или скрыт; 409 повтор/конфликт; 413 тело больше 64 КБ; 429 ограничение частоты.
+Ошибка: {"error":"Пояснение"}. Параметры запроса передаются отдельно от SQL.
+
+Пример: после GET /api/session выполнить вход, затем:
+POST /api/ideas
+X-CSRF-Token: значение из ответа входа
+{"title":"Каталог проектов","body":"Объединим идеи и команды для учебных проектов.","tags":["python","git"]}
+Далее POST /api/ideas/НОМЕР/convert с {} и создание объявления по team_id из ответа.

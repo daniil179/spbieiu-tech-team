@@ -1,0 +1,5492 @@
+{
+  "date": "2026-12-07T17:54:29.665609+03:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.16",
+  "logical_cpus": 12,
+  "database": "PostgreSQL 18.7",
+  "test_data": {
+    "users": 505,
+    "ideas": 10039,
+    "comments": 12,
+    "openings": 13
+  },
+  "warm": [
+    {
+      "endpoint": "/api/ideas?limit=20",
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "median_ms": 5.07,
+      "p95_ms": 5.64,
+      "max_ms": 6.04,
+      "samples": [
+        {
+          "ms": 6.04,
+          "status": 200
+        },
+        {
+          "ms": 5.55,
+          "status": 200
+        },
+        {
+          "ms": 5.37,
+          "status": 200
+        },
+        {
+          "ms": 4.686,
+          "status": 200
+        },
+        {
+          "ms": 5.008,
+          "status": 200
+        },
+        {
+          "ms": 4.889,
+          "status": 200
+        },
+        {
+          "ms": 4.612,
+          "status": 200
+        },
+        {
+          "ms": 4.479,
+          "status": 200
+        },
+        {
+          "ms": 5.326,
+          "status": 200
+        },
+        {
+          "ms": 4.99,
+          "status": 200
+        },
+        {
+          "ms": 4.694,
+          "status": 200
+        },
+        {
+          "ms": 5.285,
+          "status": 200
+        },
+        {
+          "ms": 5.019,
+          "status": 200
+        },
+        {
+          "ms": 4.71,
+          "status": 200
+        },
+        {
+          "ms": 5.334,
+          "status": 200
+        },
+        {
+          "ms": 5.349,
+          "status": 200
+        },
+        {
+          "ms": 5.234,
+          "status": 200
+        },
+        {
+          "ms": 4.989,
+          "status": 200
+        },
+        {
+          "ms": 5.169,
+          "status": 200
+        },
+        {
+          "ms": 4.77,
+          "status": 200
+        },
+        {
+          "ms": 5.532,
+          "status": 200
+        },
+        {
+          "ms": 5.995,
+          "status": 200
+        },
+        {
+          "ms": 5.02,
+          "status": 200
+        },
+        {
+          "ms": 5.379,
+          "status": 200
+        },
+        {
+          "ms": 4.949,
+          "status": 200
+        },
+        {
+          "ms": 4.794,
+          "status": 200
+        },
+        {
+          "ms": 5.14,
+          "status": 200
+        },
+        {
+          "ms": 5.552,
+          "status": 200
+        },
+        {
+          "ms": 5.802,
+          "status": 200
+        },
+        {
+          "ms": 5.576,
+          "status": 200
+        },
+        {
+          "ms": 4.842,
+          "status": 200
+        },
+        {
+          "ms": 4.779,
+          "status": 200
+        },
+        {
+          "ms": 5.306,
+          "status": 200
+        },
+        {
+          "ms": 5.14,
+          "status": 200
+        },
+        {
+          "ms": 5.121,
+          "status": 200
+        },
+        {
+          "ms": 4.626,
+          "status": 200
+        },
+        {
+          "ms": 5.253,
+          "status": 200
+        },
+        {
+          "ms": 5.014,
+          "status": 200
+        },
+        {
+          "ms": 4.63,
+          "status": 200
+        },
+        {
+          "ms": 4.705,
+          "status": 200
+        },
+        {
+          "ms": 5.639,
+          "status": 200
+        },
+        {
+          "ms": 5.346,
+          "status": 200
+        },
+        {
+          "ms": 5.593,
+          "status": 200
+        },
+        {
+          "ms": 4.853,
+          "status": 200
+        },
+        {
+          "ms": 4.624,
+          "status": 200
+        },
+        {
+          "ms": 4.908,
+          "status": 200
+        },
+        {
+          "ms": 5.22,
+          "status": 200
+        },
+        {
+          "ms": 5.231,
+          "status": 200
+        },
+        {
+          "ms": 4.617,
+          "status": 200
+        },
+        {
+          "ms": 4.949,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "endpoint": "/api/openings/1/recommendations",
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "median_ms": 4.15,
+      "p95_ms": 4.68,
+      "max_ms": 5.14,
+      "samples": [
+        {
+          "ms": 4.214,
+          "status": 200
+        },
+        {
+          "ms": 4.22,
+          "status": 200
+        },
+        {
+          "ms": 3.814,
+          "status": 200
+        },
+        {
+          "ms": 3.855,
+          "status": 200
+        },
+        {
+          "ms": 3.666,
+          "status": 200
+        },
+        {
+          "ms": 4.988,
+          "status": 200
+        },
+        {
+          "ms": 4.299,
+          "status": 200
+        },
+        {
+          "ms": 4.279,
+          "status": 200
+        },
+        {
+          "ms": 4.331,
+          "status": 200
+        },
+        {
+          "ms": 3.986,
+          "status": 200
+        },
+        {
+          "ms": 3.869,
+          "status": 200
+        },
+        {
+          "ms": 3.702,
+          "status": 200
+        },
+        {
+          "ms": 4.201,
+          "status": 200
+        },
+        {
+          "ms": 4.162,
+          "status": 200
+        },
+        {
+          "ms": 4.666,
+          "status": 200
+        },
+        {
+          "ms": 4.033,
+          "status": 200
+        },
+        {
+          "ms": 4.113,
+          "status": 200
+        },
+        {
+          "ms": 4.304,
+          "status": 200
+        },
+        {
+          "ms": 3.808,
+          "status": 200
+        },
+        {
+          "ms": 3.947,
+          "status": 200
+        },
+        {
+          "ms": 3.832,
+          "status": 200
+        },
+        {
+          "ms": 4.253,
+          "status": 200
+        },
+        {
+          "ms": 4.579,
+          "status": 200
+        },
+        {
+          "ms": 4.429,
+          "status": 200
+        },
+        {
+          "ms": 4.902,
+          "status": 200
+        },
+        {
+          "ms": 4.407,
+          "status": 200
+        },
+        {
+          "ms": 3.881,
+          "status": 200
+        },
+        {
+          "ms": 3.703,
+          "status": 200
+        },
+        {
+          "ms": 4.416,
+          "status": 200
+        },
+        {
+          "ms": 4.477,
+          "status": 200
+        },
+        {
+          "ms": 4.665,
+          "status": 200
+        },
+        {
+          "ms": 4.102,
+          "status": 200
+        },
+        {
+          "ms": 4.252,
+          "status": 200
+        },
+        {
+          "ms": 4.025,
+          "status": 200
+        },
+        {
+          "ms": 3.67,
+          "status": 200
+        },
+        {
+          "ms": 4.144,
+          "status": 200
+        },
+        {
+          "ms": 3.714,
+          "status": 200
+        },
+        {
+          "ms": 4.483,
+          "status": 200
+        },
+        {
+          "ms": 4.343,
+          "status": 200
+        },
+        {
+          "ms": 4.147,
+          "status": 200
+        },
+        {
+          "ms": 4.358,
+          "status": 200
+        },
+        {
+          "ms": 3.998,
+          "status": 200
+        },
+        {
+          "ms": 3.712,
+          "status": 200
+        },
+        {
+          "ms": 4.022,
+          "status": 200
+        },
+        {
+          "ms": 5.145,
+          "status": 200
+        },
+        {
+          "ms": 4.684,
+          "status": 200
+        },
+        {
+          "ms": 4.24,
+          "status": 200
+        },
+        {
+          "ms": 3.865,
+          "status": 200
+        },
+        {
+          "ms": 3.882,
+          "status": 200
+        },
+        {
+          "ms": 3.753,
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "load": {
+    "workers": 500,
+    "description": "1000 HTTP requests, up to 500 client threads; two read endpoints, same owner session for recommendations; not 500 real users.",
+    "elapsed_seconds": 3.437,
+    "requests_per_second": 290.99,
+    "requests": 1000,
+    "successful": 1000,
+    "errors": 0,
+    "median_ms": 894.61,
+    "p95_ms": 2030.1,
+    "max_ms": 2143.52,
+    "by_endpoint": [
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "requests": 500,
+        "successful": 500,
+        "errors": 0,
+        "median_ms": 889.91,
+        "p95_ms": 2009.73,
+        "max_ms": 2133.33
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "requests": 500,
+        "successful": 500,
+        "errors": 0,
+        "median_ms": 898.88,
+        "p95_ms": 2037.33,
+        "max_ms": 2143.52
+      }
+    ],
+    "samples": [
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 63.331
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 12.481
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 19.135
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 27.487
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 50.496
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 51.766
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 59.673
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 37.201
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 67.193
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 83.424
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 69.732
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 90.84
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 74.341
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 93.211
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 125.286
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 112.887
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 102.164
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 125.082
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 115.512
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 142.458
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 137.338
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 124.793
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 126.231
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 132.892
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 152.213
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 135.047
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 138.035
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 143.246
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 139.974
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 146.965
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 146.108
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 157.856
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 148.6
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 158.216
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 176.105
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 158.115
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 159.48
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 157.777
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 169.343
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 173.422
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 170.838
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 185.953
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 194.634
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 175.577
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 177.032
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 189.336
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 203.202
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 216.531
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 220.408
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 227.543
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 222.696
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 230.535
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 236.991
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 249.56
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 240.221
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 245.152
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 241.766
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 252.997
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 248.353
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 255.232
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 264.48
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 257.812
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 253.024
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 262.653
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 262.231
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 271.665
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 267.726
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 270.814
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 264.763
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 268.516
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 275.561
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 279.396
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 273.34
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 278.967
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 279.057
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 289.808
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 306.785
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 296.52
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 315.435
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 296.597
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 313.971
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 330.594
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 317.85
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 329.303
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 315.363
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 338.084
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 327.705
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 327.468
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 335.821
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 352.481
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 333.287
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 342.793
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 341.495
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 345.416
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 401.012
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 359.163
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 345.989
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 357.823
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 355.857
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 355.138
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 337.75
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 396.684
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 352.57
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 392.16
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 389.798
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 387.725
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 386.245
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 383.669
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 385.893
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 386.625
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 390.612
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 419.951
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 406.342
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 405.54
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 394.988
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 412.722
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 408.587
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 415.229
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 414.93
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 423.324
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 418.341
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 422.014
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 422.885
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 432.996
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 411.865
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 437.71
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 436.294
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 436.278
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 419.555
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 440.345
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 445.918
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 434.296
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 418.954
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 437.74
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 432.471
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 436.31
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 445.698
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 451.69
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 446.161
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 453.55
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 457.9
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 485.928
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 458.052
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 481.906
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 482.136
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 491.551
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 488.646
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 502.79
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 475.643
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 508.05
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 508.635
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 505.283
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 486.519
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 496.262
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 480.206
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 508.329
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 509.878
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 523.774
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 501.954
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 529.008
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 508.278
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 547.436
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 526.604
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 544.167
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 513.063
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 520.425
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 504.398
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 519.437
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 523.591
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 543.369
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 524.982
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 547.795
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 577.755
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 550.388
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 536.836
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 562.756
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 558.954
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 594.336
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 593.77
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 560.691
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 572.143
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 559.882
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 580.998
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 571.531
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 567.229
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 589.476
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 579.669
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 625.572
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 580.616
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 620.848
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 575.329
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 587.534
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 580.249
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 614.729
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 570.971
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 580.348
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 597.712
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 608.968
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 607.648
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 619.096
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 617.981
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 614.393
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 637.57
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 613.409
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 620.897
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 633.955
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 640.256
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 651.556
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 644.393
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 678.998
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 654.762
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 648.243
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 675.488
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 646.595
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 670.944
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 662.324
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 656.041
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 667.477
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 652.526
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 669.727
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 661.332
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 679.282
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 655.712
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 683.374
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 681.298
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 673.266
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 662.33
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 683.813
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 664.25
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 693.268
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 671.026
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 699.886
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 665.73
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 679.004
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 676.602
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 699.796
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 680.148
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 703.145
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 703.205
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 710.057
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 708.195
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 719.675
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 716.736
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 723.939
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 724.567
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 732.325
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 725.253
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 730.231
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 714.546
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 739.687
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 715.825
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 742.823
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 721.53
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 736.49
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 715.261
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 755.84
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 739.414
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 747.236
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 718.476
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 732.783
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 730.598
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 757.408
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 731.215
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 734.626
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 751.288
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 756.96
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 753.735
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 742.871
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 764.513
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 769.894
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 754.65
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 784.164
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 762.209
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 804.583
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 762.451
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 788.579
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 762.305
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 788.876
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 773.879
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 778.759
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 787.102
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 794.94
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 799.145
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 757.662
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 788.432
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 797.304
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 759.577
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 794.878
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 771.071
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 786.505
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 735.77
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 756.604
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 746.377
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 780.439
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 763.895
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 767.085
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 759.504
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 759.677
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 762.822
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 775.422
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 781.207
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 786.617
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 773.622
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 811.493
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 778.96
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 800.199
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 815.531
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 794.838
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 798.375
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 811.906
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 783.604
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 806.633
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 796.819
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 807.027
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 788.119
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 815.187
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 808.643
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 833.292
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 803.591
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 827.488
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 794.303
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 806.243
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 810.832
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 818.411
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 794.606
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 819.092
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 792.912
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 813.571
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 800.507
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 816.621
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 813.347
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 838.097
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 832.288
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 818.909
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 822.262
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 819.035
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 809.847
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 828.803
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 837.333
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 828.91
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 812.397
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 843.476
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 822.268
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 824.452
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 829.893
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 832.045
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 829.472
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 824.042
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 816.576
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 826.692
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 840.474
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 835.33
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 831.87
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 836.493
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 822.438
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 833.61
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 834.685
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 847.817
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 829.511
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 857.675
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 840.773
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 856.292
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 841.715
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 866.936
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 843.6
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 876.965
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 855.501
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 855.757
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 843.413
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 883.156
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 847.082
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 857.885
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 861.888
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 874.301
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 850.653
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 897.659
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 860.221
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 863.423
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 850.991
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 881.642
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 860.212
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 877.743
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 864.53
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 884.874
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 870.705
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 882.816
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 872.785
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 883.151
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 876.822
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 884.909
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 897.258
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 888.095
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 874.855
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 879.357
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 875.689
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 890.024
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 878.3
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 883.418
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 872.23
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 889.111
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 884.656
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 890.526
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 919.752
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 891.97
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 888.874
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 920.331
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 902.722
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 900.091
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 912.514
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 903.826
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 906.707
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 905.935
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 911.181
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 902.605
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 890.944
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 901.356
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 902.612
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 919.657
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 898.306
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 908.676
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 898.455
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 908.774
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 898.567
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 912.152
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 901.916
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 914.063
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 913.062
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 917.275
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 911.937
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 922.014
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 908.578
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 914.444
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 909.647
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 911.917
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 911.485
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 916.383
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 911.386
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 919.257
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 914.216
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 923.82
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 915.007
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 932.368
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 915.31
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 941.978
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 923.939
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 950.207
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 945.086
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 936.359
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 940.409
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 944.077
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 933.68
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 947.273
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 939.752
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 943.46
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 941.719
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 945.325
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 942.342
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 955.202
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 947.738
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 940.006
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 940.898
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 942.914
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 935.366
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 946.864
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 935.116
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 941.318
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 942.45
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 944.232
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 944.07
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 959.867
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 955.001
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 943.234
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 955.825
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 963.805
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 958.489
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 970.93
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 965.444
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 978.47
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 965.106
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 970.746
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 966.403
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 975.325
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 966.849
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 973.944
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 967.087
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 977.167
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 971.159
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 974.948
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 974.092
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 980.119
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 966.255
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 978.114
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 979.914
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 999.893
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 972.812
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 993.628
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 977.823
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 992.777
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 987.991
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 983.59
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 979.324
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 992.398
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 987.144
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1002.061
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 990.556
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 995.617
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 989.26
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1629.301
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1536.649
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1536.613
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1613.428
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1544.508
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1534.183
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1524.853
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1521.714
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1525.15
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1610.855
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1535.377
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1626.284
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1562.921
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1580.384
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1628.598
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1535.65
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1533.703
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1631.39
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1580.774
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1549.156
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1553.02
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1631.18
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1964.227
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1955.365
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1587.53
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1575.539
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1574.189
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1625.97
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2024.752
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2009.732
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1955.12
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1963.068
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1958.391
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2012.225
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1959.843
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1962.241
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1963.28
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2000.139
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2036.263
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2003.588
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2006.568
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1974.578
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2018.749
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1984.377
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2057.435
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2052.393
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2051.259
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1978.022
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1046.969
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2030.102
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2048.714
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2034.68
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2055.173
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2033.964
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2051.895
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1088.415
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1035.373
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1029.296
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1035.625
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1020.887
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1038.913
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1037.186
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1076.381
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1058.953
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1065.71
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1057.195
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1078.651
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1053.342
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1075.89
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1132.419
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1084.731
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1080.096
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1125.768
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1076.029
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1132.005
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1124.736
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1137.682
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1126.85
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2024.063
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1111.503
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1121.085
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1111.847
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1130.314
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1101.747
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1124.52
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2051.75
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2078.4
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2042.571
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2065.899
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2058.661
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2034.023
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2063.025
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2042.971
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1520.308
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2056.766
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1525.529
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2064.297
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1512.956
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2041.638
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1526.218
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1531.543
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1522.61
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1522.712
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1546.111
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1540.761
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1561.624
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1541.789
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1536.598
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1588.865
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1540.295
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1610.88
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1558.409
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1615.538
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1606.246
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1547.357
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1566.457
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1551.68
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1564.807
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1623.843
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1561.044
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1649.258
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1618.452
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1634.677
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1630.677
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1602.958
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2053.115
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2061.589
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2029.421
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2060.329
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2053.896
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2064.741
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2045.986
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2037.333
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2046.486
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2032.854
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2027.891
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2123.929
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2046.428
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2041.398
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2107.316
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2143.521
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2047.937
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2056.813
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2053.266
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2058.137
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2093.682
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2132.753
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2133.333
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2108.767
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2097.178
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2092.374
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2092.52
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2103.963
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1032.994
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2124.484
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2102.485
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 2104.993
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 2107.628
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1030.241
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1018.681
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1026.244
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1014.629
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1027.826
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1041.303
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1001.52
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1015.545
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1051.164
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1035.857
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1028.797
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1020.412
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1035.888
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1021.398
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1029.912
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1033.447
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1038.314
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1031.363
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1065.4
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1047.495
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1050.829
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1037.997
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1088.614
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1082.887
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1052.473
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1083.184
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1096.66
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1052.22
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1072.0
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1062.307
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1063.866
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1081.697
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1075.664
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1082.434
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1096.706
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1504.141
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1522.026
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1524.885
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1534.623
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1505.1
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1108.284
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1098.683
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1112.238
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1102.432
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1503.392
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 629.082
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 635.31
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 622.259
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 636.289
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 633.352
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 658.03
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 634.441
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 643.194
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 646.889
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 636.934
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 641.725
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 643.677
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 646.489
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 664.654
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 642.74
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 656.963
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 645.445
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 653.056
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 646.904
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 656.866
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 660.834
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 672.053
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 652.71
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 656.686
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 663.324
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 672.415
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 654.648
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 662.867
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 652.749
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 661.24
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 669.785
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 660.197
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 662.639
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 670.441
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 662.236
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 679.622
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 674.616
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 670.895
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 677.469
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 680.411
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 672.023
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 678.441
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 670.273
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 677.842
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 685.37
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 679.17
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 674.43
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1497.608
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 674.775
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1519.076
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1490.087
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1500.044
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1490.439
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1019.112
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1515.973
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1523.63
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1532.156
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1016.191
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1509.441
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1522.017
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 996.507
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1506.301
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1522.334
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 994.311
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 983.822
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1013.221
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1017.365
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 991.414
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1025.713
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1021.035
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1010.074
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1030.227
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 996.181
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 993.905
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1014.374
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1023.644
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1001.47
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1041.998
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1003.487
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1030.063
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1007.377
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1066.551
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1024.681
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1026.384
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1073.889
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1058.215
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1042.529
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1049.543
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1068.976
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1028.83
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1128.768
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1069.705
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1055.385
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1024.521
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1082.279
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1117.772
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1071.006
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1093.06
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1089.523
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1107.41
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1107.358
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1078.973
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1102.944
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1441.807
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1082.337
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1072.392
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1496.283
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1481.329
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1437.858
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1478.517
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1448.809
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1447.061
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1447.116
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1511.803
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1431.631
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1502.286
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1525.563
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1509.988
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1475.597
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1467.934
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1475.76
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1492.53
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1500.442
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1497.911
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1516.828
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1514.102
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1524.171
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1563.0
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1496.029
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1557.04
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1553.502
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1561.271
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1525.571
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1541.17
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1502.514
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1530.101
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1535.329
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 555.63
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 543.669
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 555.624
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 531.433
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 559.715
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 549.022
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 558.025
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 571.066
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 570.123
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 573.406
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 580.308
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 570.654
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 594.444
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 597.874
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 590.889
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 593.936
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 595.94
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 596.193
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 605.826
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 588.76
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 599.808
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1514.476
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1516.29
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1520.475
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1541.112
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1523.589
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1519.458
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1512.35
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1513.264
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1544.544
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1544.833
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1548.91
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1520.455
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1529.479
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1003.74
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1008.715
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1011.415
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1539.476
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1002.424
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1024.921
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1025.172
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1033.709
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1056.212
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1027.136
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1026.694
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1084.917
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1037.917
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1050.108
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1077.484
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1057.652
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1079.265
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1095.124
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1086.322
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1056.09
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1091.097
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1058.926
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1081.798
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1078.809
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1119.973
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1108.681
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1086.828
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1098.824
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1108.418
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1576.239
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1580.585
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1524.877
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1541.976
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1118.674
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1509.668
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1522.486
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1509.016
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1576.352
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1600.387
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1579.219
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1523.395
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1545.67
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1545.927
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1587.107
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1608.555
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1570.986
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1590.438
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1570.335
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1576.617
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1557.697
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1580.411
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1561.361
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1573.653
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1604.499
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1608.321
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1607.11
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1609.466
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 493.285
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 504.818
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 494.417
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 522.505
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 519.387
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 518.415
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 521.134
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 528.155
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 541.818
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 554.415
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 544.08
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 553.44
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 552.143
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 560.186
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 551.647
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 555.364
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 544.436
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 583.62
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 581.935
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 587.951
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 585.62
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 594.157
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 590.282
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 598.508
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 601.25
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 600.942
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 599.567
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 603.988
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 971.783
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 990.028
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 1011.406
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1008.948
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 972.094
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 983.993
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 973.57
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 971.98
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 962.511
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 975.025
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 983.676
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 998.736
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 980.81
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 992.605
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 993.107
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 981.306
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 990.001
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 993.795
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 987.142
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 999.751
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 983.234
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 1004.309
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 991.924
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 995.234
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 992.07
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 992.789
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 976.897
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 992.505
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 980.474
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 987.804
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 986.038
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 989.504
+      },
+      {
+        "endpoint": "/api/ideas?limit=20",
+        "status": 200,
+        "ms": 992.643
+      },
+      {
+        "endpoint": "/api/openings/1/recommendations",
+        "status": 200,
+        "ms": 993.112
+      }
+    ]
+  },
+  "sql_comparison": {
+    "unbounded": {
+      "rows": 10015,
+      "median_ms": 47.54
+    },
+    "paginated": {
+      "rows": 20,
+      "median_ms": 0.259
+    }
+  },
+  "explain": [
+    "Limit  (cost=0.29..2.64 rows=20 width=265) (actual time=0.008..0.013 rows=20.00 loops=1)",
+    "  Buffers: shared hit=4",
+    "  ->  Index Scan using ideas_visible_recent on ideas  (cost=0.29..1176.27 rows=10003 width=265) (actual time=0.008..0.010 rows=20.00 loops=1)",
+    "        Index Searches: 1",
+    "        Buffers: shared hit=4",
+    "Planning:",
+    "  Buffers: shared hit=3",
+    "Planning Time: 0.108 ms",
+    "Execution Time: 0.024 ms"
+  ]
+}

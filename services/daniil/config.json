@@ -1,0 +1,4 @@
+{
+  "recommendations": {"skill_weight": 3, "course_weight": 1, "free_hours_weight": 1, "minimum_hours": 2},
+  "templates": {"application": "{actor}: новое обращение по объявлению «{title}».", "decision": "Решение по обращению «{title}»: {status}.", "comment": "Новый комментарий от {actor} к идее «{title}».", "mention": "Упоминание от {actor} в обсуждении «{title}»."}
+}
