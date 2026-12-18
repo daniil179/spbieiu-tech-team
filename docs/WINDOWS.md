@@ -3,7 +3,7 @@
 ## Один раз до демонстрации
 
 1. Установите Node.js **24 LTS**, Python **3.12** с Python Launcher и PostgreSQL с pgAdmin. После установки откройте новое окно проводника/терминала. Visual Studio не требуется.
-2. Скачайте проект из закрытого репозитория: Code → Download ZIP. Распакуйте архив полностью, например в `C:\Projects\spbieiu-tech-team`. Не запускайте файлы прямо внутри ZIP.
+2. Скачайте проект из репозитория: Code → Download ZIP. Распакуйте архив полностью, например в `C:\Projects\spbieiu-tech-team`. Не запускайте файлы прямо внутри ZIP.
 3. В pgAdmin подключитесь к своему серверу PostgreSQL. В Query Tool базы `postgres` выполните **по отдельности**, без BEGIN:
 
 ```sql
